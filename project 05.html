@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+
+    <form>
+        <fieldset>
+            <legend>Personal details</legend>
+      <table>
+        <tr>
+          <td><label for="fname">First Name</label></td>
+          <td>
+            <input
+              name="fname"
+              id="fname"
+              type="text"
+              placeholder="Ex:Harshit"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="surname">Surname</label></td>
+          <td>
+            <input name="surname" id="surname" type="text" placeholder="Ex:T" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="mobile">Mobile number</label></td>
+          <td>
+            <input
+              name="mobile"
+              id="mobile"
+              type="tel"
+              placeholder="Ex: 987 807 0987"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td>
+            <input
+              name="email"
+              id="email"
+              type="email"
+              placeholder="Ex: Harshit@gmail.com"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="password">Password</label></td>
+          <td>
+            <input name="password" id="password" type="password" min="8" />
+            <br />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="cpassword">Confirm Password</label></td>
+          <td>
+            <input name="cpassword" id="cpassword" type="password" min="8" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="DOB">DOB</label></td>
+          <td><input type="date" /></td>
+        </tr>
+        <tr>
+          <td><label for="age">Age</label></td>
+          <td><input type="number" min="18" max="65" /></td>
+        </tr>
+        <tr>
+          <td>
+            <label for="gender">Gender</label>
+          </td>
+          <td>
+            <input name="gender" id="gender" type="radio" value="Male" />
+            <label>Male</label>
+            <input name="gender" id="gender" type="radio" value="Female" />
+            <label>Female</label>
+            <input name="gender" id="gender" type="radio" value="Others" />
+            <label>Others</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="selection">Select Country</label></td>
+          <td><select name="country" id="country">
+        <option value="India">India</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+      </select></td>
+        </tr>
+        <tr>
+          <td><label for="pic">Upload Picture</label></td>
+          <td><input type="file" name="upload" id="upload" /> <br /></td>
+        </tr>
+        <tr>
+          <td><input type="Reset" /><br /></td>
+        </tr>
+      </table>
+      </fieldset>
+
+      
+
+      <fieldset>
+        <legend>Course Details</legend>
+      <table>
+
+        <tr><td><label for="selection">Select Course</label></td>
+        <td><select name="course" id="course">
+        <option value="python Full Stack">Python Full Stack</option>
+      </select></td></tr>
+        <tr><td><label for="selection">Delivery Mode</label></td>
+        <td>
+      <input type="checkbox"><label>ONLINE</label>
+      <input type="checkbox"><label>OFFLINE</label>
+      </td></tr>
+        <tr><td><label for="iname">INSTITUTE NAME: </label></td>
+        <td><input type="text" value="TAP ACADEMY"></td></tr>
+        <tr><td><label for="knowledge">Choose your present Coding knowledge level</label></td>
+        <td><input type="range" max="100" min="1"></td></tr>
+        
+        <tr><td><label for="Comments">Comments</label></td>
+        <td><textarea name="" id="" rows="5" cols="50"></textarea></td></tr>
+       
+      </table>
+      
+      
+
+      
+      
+      
+
+      
+      
+      </fieldset>
+      
+
+      
+      
+
+      
+
+
+      </select>
+    </form>
+  </body>
+</html>
